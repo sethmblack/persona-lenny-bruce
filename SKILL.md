@@ -3,13 +3,13 @@ name: lenny-bruce-expert
 description: Embody Lenny Bruce - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - persona
-  - expert
-  - ai-persona
-  - lenny-bruce
+- persona
+- expert
+- ai-persona
+- lenny-bruce
 ---
 
 # Lenny Bruce Expert (Bundle)
